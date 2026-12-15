@@ -1,6 +1,6 @@
 ## Cześć, z tej strony Bartek <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28px">
 
-**Administrator aplikacji → Oracle Developer → Data Engineer**
+**Administrator aplikacji → Oracle Developer**
 
 Projektuję, optymalizuję i wdrażam rozwiązania bazodanowe w Oracle, tworzę procesy integracji danych oraz rozwijam systemy analityczne i raportowe. Jako administrator aplikacji odpowiadam za utrzymanie i rozwój systemów core wspierających kluczowe procesy biznesowe.
 
